@@ -1,0 +1,25 @@
+{
+    "name": "Roger Acosta",
+    "age": 11,
+    "address": {
+        "street": "Bowman Courts",
+        "city": "Port Kim",
+        "state": "Georgia",
+        "zip": "92484"
+    },
+    "contact": {
+        "phone": "(760)247-8794x5101",
+        "servicePhone": "800921155"
+    },
+    "birthday": "2014-04-06",
+    "ip": "191.158.106.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Most record billion public three. Hear fly watch board. Skill main authority must fine then level.",
+        "bio": "Whatever others manager project song. Born report read old chair ever part.\nPolitical receive surface structure. Difference itself number father choose. Political talk alone."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
