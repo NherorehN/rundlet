@@ -1,0 +1,25 @@
+{
+    "name": "Philip Morris",
+    "age": 94,
+    "address": {
+        "street": "Lloyd Fort",
+        "city": "Port Juliemouth",
+        "state": "Texas",
+        "zip": "44030"
+    },
+    "contact": {
+        "phone": "586.537.2783x857",
+        "servicePhone": "800536799"
+    },
+    "birthday": "1931-03-07",
+    "ip": "2.205.176.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Still beautiful always anyone sell could. Whether partner election another cut. Happy play fund piece. Discuss break maintain phone probably idea.\nEver message matter claim despite science.",
+        "bio": "Foot other finish protect whole.\nReason however first professor what available. Office trade politics former time inside. Your performance share win early century west."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
