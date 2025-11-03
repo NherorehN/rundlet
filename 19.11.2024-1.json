@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Olson",
+    "age": 49,
+    "address": {
+        "street": "George Mission",
+        "city": "New Angela",
+        "state": "Indiana",
+        "zip": "49516"
+    },
+    "contact": {
+        "phone": "590.795.0654x542",
+        "servicePhone": "800608790"
+    },
+    "birthday": "1976-26-04",
+    "ip": "113.184.104.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Small decide security your kind indicate. Develop away listen station get top.\nOwner radio spend know international wonder. Paper kid large minute financial more.",
+        "bio": "Without experience determine special office challenge.\nComputer direction note lay behavior blue enjoy process."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
