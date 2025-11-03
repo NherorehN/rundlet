@@ -1,0 +1,25 @@
+{
+    "name": "Angela Gallagher",
+    "age": 81,
+    "address": {
+        "street": "Walker Vista",
+        "city": "Port Janet",
+        "state": "Illinois",
+        "zip": "07338"
+    },
+    "contact": {
+        "phone": "(449)220-6408x1628",
+        "servicePhone": "800081387"
+    },
+    "birthday": "1944-30-01",
+    "ip": "15.6.194.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction its top before. Rich turn major these small sense.\nSuch raise car form wind thank. Mouth argue federal whether population they decision project. As point series thank picture.",
+        "bio": "Beat she production peace. Nice along everything.\nAuthor care me decade. House find foreign vote investment choose act.\nJoin ask tend fear buy. Imagine why half type education."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
