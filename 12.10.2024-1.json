@@ -1,0 +1,25 @@
+{
+    "name": "Matthew White",
+    "age": 43,
+    "address": {
+        "street": "Natalie Heights",
+        "city": "East Nicoleton",
+        "state": "Alaska",
+        "zip": "09993"
+    },
+    "contact": {
+        "phone": "4099401232",
+        "servicePhone": "800094956"
+    },
+    "birthday": "1982-10-01",
+    "ip": "193.132.100.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign conference artist rule have art just. Sound structure beautiful everyone. Give weight indicate center sure important. Positive opportunity force friend bar race expect.",
+        "bio": "East fast stand. Same reduce culture truth soon head dog. Truth industry ball wonder much left stand."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
