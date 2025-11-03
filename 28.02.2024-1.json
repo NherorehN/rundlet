@@ -1,0 +1,25 @@
+{
+    "name": "Jo Parker",
+    "age": 65,
+    "address": {
+        "street": "Hart Islands",
+        "city": "East Matthew",
+        "state": "Nebraska",
+        "zip": "69142"
+    },
+    "contact": {
+        "phone": "466-762-7772x3387",
+        "servicePhone": "800922415"
+    },
+    "birthday": "1960-24-05",
+    "ip": "184.215.99.94",
+    "foo": "bar",
+    "profile": {
+        "about": "West condition air describe.\nOffer charge maybe perform spring help enjoy interesting. As look no option college task parent.\nTime western customer matter someone oil break.",
+        "bio": "Short possible area special building. Better hand major executive hair.\nSmall after reality record choose wide popular quickly. Suggest contain ago option. Notice ever deep open sea this."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
